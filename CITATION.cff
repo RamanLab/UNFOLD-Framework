@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "UNFOLD"
+type: software
+abstract: "Map everything that three-gene regulatory circuits can do, and measure their robustness, plasticity, evolvability and canalisation in one framework."
+authors:
+  - given-names: "Debomita"
+    family-names: "Chakraborty"
+  - given-names: "Raghunathan"
+    family-names: "Rengaswamy"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/UNFOLD-Framework"
+url: "https://ramanlab.github.io/software/unfold/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "UNFOLDing Robustness, Plasticity, Evolvability and Canalisation of Biological Function"
+  authors:
+    - given-names: "Debomita"
+      family-names: "Chakraborty"
+    - given-names: "Raghunathan"
+      family-names: "Rengaswamy"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "PLoS Computational Biology"
+  year: 2026
+  volume: "22"
+  start: "e1014289"
+  doi: "10.1371/journal.pcbi.1014289"
+

@@ -1,6 +1,8 @@
 # UNFOLDing-Robustness-Plasticity-Evolvability-and-Canalisation-of-Biological-Function
 
-This repository contains code to reproduce the work from the manuscript "A Unified Framework To Dissect Robustness Plasticity Evolvability and Canalisation of Biological Function." (https://www.biorxiv.org/content/10.1101/2025.03.03.641119v1.full.pdf) \ \
+[![Paper](https://img.shields.io/badge/PLoS_Computational_Biology-10.1371%2Fjournal.pcbi.1014289-2ea44f)](https://doi.org/10.1371/journal.pcbi.1014289) [![Protocol](https://img.shields.io/badge/Protocol-Methods_Mol_Biol-b45309)](https://doi.org/10.1007/978-1-0716-5583-2_5) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/unfold/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+This repository contains code to reproduce the work in "UNFOLDing Robustness, Plasticity, Evolvability and Canalisation of Biological Function", *PLoS Computational Biology* (2026), [doi:10.1371/journal.pcbi.1014289](https://doi.org/10.1371/journal.pcbi.1014289) (preprint: [bioRxiv](https://www.biorxiv.org/content/10.1101/2025.03.03.641119v1)). A step-by-step protocol is published in *Methods in Molecular Biology* ([doi:10.1007/978-1-0716-5583-2_5](https://doi.org/10.1007/978-1-0716-5583-2_5)). \ \
 **Workflow Diagram**\
 ![workflow_diagram](https://github.com/user-attachments/assets/bcd67d8a-d91f-4365-a751-c789bc7d2553)
 
@@ -154,20 +156,34 @@ iv. Function `plot_freq_of_canalised_circuits_vs_sd_for_fcat` and `plot_freq_of_
 Cite this repository:
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15387089.svg)](https://doi.org/10.5281/zenodo.15387089)
 
+## Citation
 
+If you use UNFOLD in your work, please cite:
 
+> Debomita Chakraborty, Raghunathan Rengaswamy, Karthik Raman (2026). UNFOLDing Robustness, Plasticity, Evolvability and Canalisation of Biological Function. *PLoS Computational Biology* **22**:e1014289. [doi:10.1371/journal.pcbi.1014289](https://doi.org/10.1371/journal.pcbi.1014289)
 
+```bibtex
+@article{Chakraborty2026UNFOLDing,
+  author  = {Debomita Chakraborty and Raghunathan Rengaswamy and Karthik Raman},
+  title   = {UNFOLDing Robustness, Plasticity, Evolvability and Canalisation of Biological Function},
+  journal = {PLoS Computational Biology},
+  year    = {2026},
+  volume  = {22},
+  pages   = {e1014289},
+  doi     = {10.1371/journal.pcbi.1014289}
+}
+```
 
+**Step-by-step protocol.** A detailed walkthrough is published in *Methods in Molecular Biology*. If you followed it, please also cite:
 
+> Debomita Chakraborty, Raghunathan Rengaswamy, Karthik Raman (2026). Design Space Exploration of Genetic Circuits Using the UNFOLD Framework. *Methods Mol Biol* **3083**:69–83. [doi:10.1007/978-1-0716-5583-2_5](https://doi.org/10.1007/978-1-0716-5583-2_5)
 
+## Learn more
 
+- **Project page:** [ramanlab.github.io/software/unfold](https://ramanlab.github.io/software/unfold/): an overview, how others have used it, and related publications
+- **Archived release (Zenodo):** https://doi.org/10.5281/zenodo.15387089
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
 
+## License
 
-
-
-
-
-
-
-
-
+Released under the [MIT License](LICENSE).
